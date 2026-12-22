@@ -1,0 +1,11 @@
+{
+  "items": {
+    "w52-pin-p3b": {
+      "path": "2027-01/w52-pin-p3b.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-pin-p3b.png",
+      "sha256": "47e033d5e460e254971e075bf3c5ecd8769b1ed45e2a9900fbf0d6567f1f5130",
+      "source_sha256": "0d01f93d48fe8359083929c61a146c1c751100fece66ab625e25f000da7f7f37"
+    }
+  },
+  "schema": "mp.assets_manifest.v1"
+}
