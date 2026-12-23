@@ -1,5 +1,17 @@
 {
   "items": {
+    "w52-pin-p1b": {
+      "path": "2027-01/w52-pin-p1b.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-pin-p1b.png",
+      "sha256": "77268b7202bc4c869ce73f887d0c128a186863f37252d00db9afc576bc19f5f3",
+      "source_sha256": "2ddece9f209bb74cbea7a29f5308e27f7e38dd709a46d9c7b7af48f8f6ce0547"
+    },
+    "w52-pin-p2b": {
+      "path": "2027-01/w52-pin-p2b.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-pin-p2b.png",
+      "sha256": "b485cd87f2b5b9b82acc68895f854af48577c1ddc7bd712f618c84e09a659f42",
+      "source_sha256": "1127ca07892f5c4011ada178d7c80eb6e7a3c655348daecb1e6463116d29610a"
+    },
     "w52-pin-p3b": {
       "path": "2027-01/w52-pin-p3b.png",
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-pin-p3b.png",
