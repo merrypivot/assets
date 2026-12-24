@@ -17,6 +17,30 @@
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-pin-p3b.png",
       "sha256": "47e033d5e460e254971e075bf3c5ecd8769b1ed45e2a9900fbf0d6567f1f5130",
       "source_sha256": "0d01f93d48fe8359083929c61a146c1c751100fece66ab625e25f000da7f7f37"
+    },
+    "w52-pin-p4c": {
+      "path": "2027-01/w52-pin-p4c.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-pin-p4c.png",
+      "sha256": "a2ef3eb55ccbdf0e61ae1667f5f6d222c83b7169f4f983190fdd39bfb2d42941",
+      "source_sha256": "8716cc6f6f628eec2d313a8e0607b17d374d46f4523cd0ef1ab2c0a87536e6dc"
+    },
+    "w52-vid-v02c": {
+      "path": "2027-01/w52-vid-v02c.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-vid-v02c.mp4",
+      "sha256": "c8d8110df2382b341185bf166d121334c462b38dd3e74812ca6e4f0f3cef173a",
+      "source_sha256": "d085c563f64414ab444aa129dde738fc8ff129b069d98a3944876e35fee1ba27"
+    },
+    "w52-vid-v03c": {
+      "path": "2027-01/w52-vid-v03c.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-vid-v03c.mp4",
+      "sha256": "afe535e07d53ef92cb6a7780f7aac30da5f761b11d9ae20b5adc84929240486f",
+      "source_sha256": "3ce7d482fb3aace856abfe913286566a1902eae1a62ccfd9a3aa30d4b246e463"
+    },
+    "w52-vid-v04c": {
+      "path": "2027-01/w52-vid-v04c.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-vid-v04c.mp4",
+      "sha256": "b87e25b07f971d109d435361ec1b980a4ceee65047fe23231eeea945549fd693",
+      "source_sha256": "07e9c131be4fc521824336dc3ac27326a62867dda6aa161cdd8ba590ea05f587"
     }
   },
   "schema": "mp.assets_manifest.v1"
