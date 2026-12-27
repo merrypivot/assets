@@ -1,5 +1,11 @@
 {
   "items": {
+    "kit-store-cover-01": {
+      "path": "2027-01/kit-store-cover-01.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/kit-store-cover-01.png",
+      "sha256": "24ae69c67c55cb0f2737f2ec7f7a74e780b11511712278f97d07e347f90347df",
+      "source_sha256": "6fbb903395f713cbda3ddb6e4bc88adaee781fb782d2451c3ddded78caebe7de"
+    },
     "w52-pin-p1b": {
       "path": "2027-01/w52-pin-p1b.png",
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-pin-p1b.png",
