@@ -102,6 +102,12 @@
       "sha256": "a78fe01b025da54cb6f2c28cbabb2229e3d1d5ad3f6bbb2ef93c4314e5075a37",
       "source_sha256": "e44bbc5e996815ac5ff2985e5e9cc36dc70a9e2678ff12c8564ff6ba647791db"
     },
+    "w53-pin-cl-02": {
+      "path": "2027-01/w53-pin-cl-02.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-cl-02.png",
+      "sha256": "744e575c88309f274d6c779a68c1df73c50f0ef3f79e4a2865714b2a6697046f",
+      "source_sha256": "66a7317e859f319ac68630270b6961b3bfab6ba540b87426cfc33fbcf80e5405"
+    },
     "w53-vid-01": {
       "path": "2027-01/w53-vid-01.mp4",
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-vid-01.mp4",
