@@ -102,6 +102,30 @@
       "sha256": "a78fe01b025da54cb6f2c28cbabb2229e3d1d5ad3f6bbb2ef93c4314e5075a37",
       "source_sha256": "e44bbc5e996815ac5ff2985e5e9cc36dc70a9e2678ff12c8564ff6ba647791db"
     },
+    "w53-pin-05": {
+      "path": "2027-01/w53-pin-05.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-05.png",
+      "sha256": "6eee08b112e1f58538a0909b83a54a962ef7caa210efe9b5adb40af95b82d41d",
+      "source_sha256": "ef6691e3f271be5171606b8c0777eb2e5c108b756efec715f549548a840e9c16"
+    },
+    "w53-pin-06": {
+      "path": "2027-01/w53-pin-06.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-06.png",
+      "sha256": "c9888006d12ec3b8b46ae0d2f1a5a1fd45e607b0d6bdb01e13aa9f4b1b5615fe",
+      "source_sha256": "3ba43b330d3695a00e864ecd789aa22065e7547b75a73fbddb6d6ee5cd8d1419"
+    },
+    "w53-pin-07": {
+      "path": "2027-01/w53-pin-07.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-07.png",
+      "sha256": "2b53943bc1d8d1b7159f2b8ede794d4416b24db7acccbfe5b5081815c282f1b5",
+      "source_sha256": "602c79905ddafba1511f7d038177683a280bbb2eaf9e27efa84312f30db427ce"
+    },
+    "w53-pin-08": {
+      "path": "2027-01/w53-pin-08.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-08.png",
+      "sha256": "5d98721b7b402b21ea3fe7d168bb75d7f22d7355928194a1113ef41485c10813",
+      "source_sha256": "f5295805f65e76ae39a6e4b6602619d5ea1309349167b67889b951b42d880612"
+    },
     "w53-pin-cl-02": {
       "path": "2027-01/w53-pin-cl-02.png",
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-cl-02.png",
