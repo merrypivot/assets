@@ -126,6 +126,24 @@
       "sha256": "5d98721b7b402b21ea3fe7d168bb75d7f22d7355928194a1113ef41485c10813",
       "source_sha256": "f5295805f65e76ae39a6e4b6602619d5ea1309349167b67889b951b42d880612"
     },
+    "w53-pin-09": {
+      "path": "2027-01/w53-pin-09.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-09.png",
+      "sha256": "527ccb46ace9e63855acb0c9b35ee36a6e98afe608ef6a3e39121211b9d90877",
+      "source_sha256": "3a4b17cc8f38c546ec13b7bd141cdbb9ac95037f9dd00f297a5b1c29da6446ad"
+    },
+    "w53-pin-10": {
+      "path": "2027-01/w53-pin-10.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-10.png",
+      "sha256": "1c478752fcab530a60c3ef6d48bc37101d586e98b1c204497212643c38a8195c",
+      "source_sha256": "b8c36b0049d894d99ab288dacd00f4b90480986a8a7a5b72b644f3a9f262ad12"
+    },
+    "w53-pin-cl-01c": {
+      "path": "2027-01/w53-pin-cl-01c.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-cl-01c.png",
+      "sha256": "10cb3b3c6dee451be765db85c7946e3b16218597a25983d3a1d3657118abb713",
+      "source_sha256": "a0215aefe99f34d1637d3d5fdb1e49c2c142ffdf81d945b2cb6de81e7184f979"
+    },
     "w53-pin-cl-02": {
       "path": "2027-01/w53-pin-cl-02.png",
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-cl-02.png",
@@ -149,6 +167,12 @@
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-vid-01-tt.mp4",
       "sha256": "19143f322aab28e0148a52572305c4e1f2d82c701e715e1ca41554113419c01b",
       "source_sha256": "d324680939da631641855476263bbac6f4f50d1c99225a7d7b3a70bd9eea710a"
+    },
+    "w53-vid-02": {
+      "path": "2027-01/w53-vid-02.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-vid-02.mp4",
+      "sha256": "9e53b61d1fae75647bf87e39f16e9967db1f65ad4345e5c0d23a2c78d5b2fe95",
+      "source_sha256": "1c6d577d57021d6b8d465681e8851960afa2c24d21abb282082f32ae60e1f90e"
     }
   },
   "schema": "mp.assets_manifest.v1"
