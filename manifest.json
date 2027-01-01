@@ -12,6 +12,36 @@
       "sha256": "24ae69c67c55cb0f2737f2ec7f7a74e780b11511712278f97d07e347f90347df",
       "source_sha256": "6fbb903395f713cbda3ddb6e4bc88adaee781fb782d2451c3ddded78caebe7de"
     },
+    "w01-pin-01": {
+      "path": "2027-01/w01-pin-01.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-pin-01.png",
+      "sha256": "55da79b04bd1e7809863b8df734601c09bbd5895140ddd708e003ef3ab165826",
+      "source_sha256": "0aed2224dd777f67b330a6e5be500348c878e2439da9a31495cd4f4999f3ffe5"
+    },
+    "w01-pin-02": {
+      "path": "2027-01/w01-pin-02.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-pin-02.png",
+      "sha256": "b30d8cb22596fbb5e4c66929c30e9bce435013942acd04dc5435c34a6dc95cd6",
+      "source_sha256": "ea9c51bbca0821c0b6f43da87981b6d43b18f6e3f8ca492fe35c09547bc993ff"
+    },
+    "w01-vid-01": {
+      "path": "2027-01/w01-vid-01.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-vid-01.mp4",
+      "sha256": "e449e8f9f889d004084e673ac63a9ce5e6604a0bb9a11ba680caf457ba34ff86",
+      "source_sha256": "a0bcede96411d5b79bd6e9bd73edbff50bd2258ef076144bb976f42b1b661c55"
+    },
+    "w01-vid-01-ig": {
+      "path": "2027-01/w01-vid-01-ig.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-vid-01-ig.mp4",
+      "sha256": "e449e8f9f889d004084e673ac63a9ce5e6604a0bb9a11ba680caf457ba34ff86",
+      "source_sha256": "a0bcede96411d5b79bd6e9bd73edbff50bd2258ef076144bb976f42b1b661c55"
+    },
+    "w01-vid-01-tt": {
+      "path": "2027-01/w01-vid-01-tt.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-vid-01-tt.mp4",
+      "sha256": "e449e8f9f889d004084e673ac63a9ce5e6604a0bb9a11ba680caf457ba34ff86",
+      "source_sha256": "a0bcede96411d5b79bd6e9bd73edbff50bd2258ef076144bb976f42b1b661c55"
+    },
     "w52-pin-p1b": {
       "path": "2027-01/w52-pin-p1b.png",
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w52-pin-p1b.png",
@@ -138,6 +168,30 @@
       "sha256": "1c478752fcab530a60c3ef6d48bc37101d586e98b1c204497212643c38a8195c",
       "source_sha256": "b8c36b0049d894d99ab288dacd00f4b90480986a8a7a5b72b644f3a9f262ad12"
     },
+    "w53-pin-11": {
+      "path": "2027-01/w53-pin-11.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-11.png",
+      "sha256": "06cda0b5b0321fa4fc2576d702721183c2316952acbaa04d8cc0856ce67565e2",
+      "source_sha256": "f6aa4561197f7e5db8416abdf414b55a210873c854e13e6c7283f6d6a8b9687e"
+    },
+    "w53-pin-12": {
+      "path": "2027-01/w53-pin-12.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-12.png",
+      "sha256": "2e204bb20ed3cf03fa9ca3afebb2b232869ba05a75a97669d0dfe9cb1d9dc1da",
+      "source_sha256": "7dc6a4c1afbc43550070b2bdc8ff048902805ea8f6ae4d864ed32c78a1f1a195"
+    },
+    "w53-pin-13": {
+      "path": "2027-01/w53-pin-13.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-13.png",
+      "sha256": "2e9af31fe055673733460c4ddac53580b94a030e79f71b0e2fbd9d5d7a8251ff",
+      "source_sha256": "f3ead75449ea59a6987c721110c94f902b251ac974a1fc48f56825ac9d1a83b4"
+    },
+    "w53-pin-14": {
+      "path": "2027-01/w53-pin-14.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-14.png",
+      "sha256": "f0f42f4478e78a2d8ad3c2e95cc686f173ebc0fcf0f1b3dcd2d6f18ff98cc76e",
+      "source_sha256": "b6f94c481edef00861766c5da72d00a51a926c30f16de8548299b05f71c1b922"
+    },
     "w53-pin-cl-01c": {
       "path": "2027-01/w53-pin-cl-01c.png",
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-cl-01c.png",
@@ -173,6 +227,12 @@
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-vid-02.mp4",
       "sha256": "9e53b61d1fae75647bf87e39f16e9967db1f65ad4345e5c0d23a2c78d5b2fe95",
       "source_sha256": "1c6d577d57021d6b8d465681e8851960afa2c24d21abb282082f32ae60e1f90e"
+    },
+    "w53-vid-03": {
+      "path": "2027-01/w53-vid-03.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-vid-03.mp4",
+      "sha256": "981617a36123334607b2e391ea0c377baba1c5e43b11c46128a320ac15717c9d",
+      "source_sha256": "76847a3b19995b741037f958a83b6d09fc00df6dfc81308f277f14c912253110"
     }
   },
   "schema": "mp.assets_manifest.v1"
