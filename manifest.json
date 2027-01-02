@@ -12,6 +12,12 @@
       "sha256": "24ae69c67c55cb0f2737f2ec7f7a74e780b11511712278f97d07e347f90347df",
       "source_sha256": "6fbb903395f713cbda3ddb6e4bc88adaee781fb782d2451c3ddded78caebe7de"
     },
+    "w01-ig-06": {
+      "path": "2027-02/w01-ig-06.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-02/w01-ig-06.png",
+      "sha256": "dd19451321df3a600c96e2497200b5ebf5f9a286552a245fdd6ba6ae4e3b144e",
+      "source_sha256": "3cab9335116e2b36f2fc2fc2db270a0438bcd7ddcd45cbead83a1c55e432cb9b"
+    },
     "w01-pin-01": {
       "path": "2027-01/w01-pin-01.png",
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-pin-01.png",
@@ -23,6 +29,72 @@
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-pin-02.png",
       "sha256": "b30d8cb22596fbb5e4c66929c30e9bce435013942acd04dc5435c34a6dc95cd6",
       "source_sha256": "ea9c51bbca0821c0b6f43da87981b6d43b18f6e3f8ca492fe35c09547bc993ff"
+    },
+    "w01-pin-03": {
+      "path": "2027-01/w01-pin-03.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-pin-03.png",
+      "sha256": "45e1f1721974a0f19eb93e7d9490f7008be6f3159b96cfd57427d5c3574f7ac1",
+      "source_sha256": "7ca994e6edb1db8842f10d0caca505ffd5d5cd42680ffa8284cd8f7ec204a895"
+    },
+    "w01-pin-04": {
+      "path": "2027-01/w01-pin-04.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-pin-04.png",
+      "sha256": "537acbb1359f4c9c79040bb794d1eb7906e485a1b48663e025304fc900ef37f0",
+      "source_sha256": "726f3c5d95e1887447f911af802b02fa1f834e257c0f1c095f95e07fcb377541"
+    },
+    "w01-pin-05": {
+      "path": "2027-01/w01-pin-05.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-pin-05.png",
+      "sha256": "46f8ff5d6fb3de5048fddfefaca2e94f39edbc053d154831f31a55b2f86d8659",
+      "source_sha256": "6aa53823de1910573f8cfa54958f5a0ee0260e6435582a53fe54e6fe059198c7"
+    },
+    "w01-pin-06": {
+      "path": "2027-01/w01-pin-06.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-pin-06.png",
+      "sha256": "f0f71cb4a0249921b02e2cffb9d5f308e3947318a3bb6d148defa265b0bf6ab4",
+      "source_sha256": "da2172c7474e7fba1f6b2b7da9a60823a365e2d274b272a52c7eededefd3a792"
+    },
+    "w01-pin-07": {
+      "path": "2027-01/w01-pin-07.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-pin-07.png",
+      "sha256": "1046fd296f904931fd75c3ee8694b1316123285b9b24e8a811775d262e11abb3",
+      "source_sha256": "90e20155c31c1c9fb0c2089de3a32104692b99e318c9b376d76bf89e22ce6132"
+    },
+    "w01-pin-08": {
+      "path": "2027-01/w01-pin-08.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-pin-08.png",
+      "sha256": "90016f3d442cdd57c70075dc93476bb9fe2b0bb71c8582aae567aeca2e9669b4",
+      "source_sha256": "649f2e094ce1087caa858d271a18b1e851efedadfeeb447b26836db7a2ee1ba2"
+    },
+    "w01-tt-01": {
+      "path": "2027-01/w01-tt-01.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-tt-01.mp4",
+      "sha256": "452d6a85513fd0c682503f593b978a2b4464c52ae25208372010c623dce97bdd",
+      "source_sha256": "5b55c7a6057adc497d3eb3770dcf755b0a4bc176efe97ef54a9fffad797d9391"
+    },
+    "w01-tt-02": {
+      "path": "2027-01/w01-tt-02.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-tt-02.mp4",
+      "sha256": "a0b67611ac77cd8ebbd91a175c9b012e0ab98ba77c2095e100c18a038090bfdf",
+      "source_sha256": "f5dca02bbad4b547c525c3645bb5bcc108cc7f7ed761b8039cf41f8c3ea585e0"
+    },
+    "w01-tt-03": {
+      "path": "2027-01/w01-tt-03.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-tt-03.mp4",
+      "sha256": "210837d86d6b7ad8009dfa1e3310818a30ec3ea29581bbaf3e49935f7937ac22",
+      "source_sha256": "0b6bc2d0bdeb72056336fc81a87dce86e57f4a74ed7594d6da2129d3f9e5adbb"
+    },
+    "w01-tt-05": {
+      "path": "2027-01/w01-tt-05.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-tt-05.mp4",
+      "sha256": "d08ee4ce4f8209bd0b45b5fa7886014fd3d0c59fcdb2596104b00bde271e697b",
+      "source_sha256": "a4d47ad1c199823fcf9a882fab315faa93a847b1180ed7c068d106cccead3682"
+    },
+    "w01-tt-07": {
+      "path": "2027-01/w01-tt-07.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-tt-07.mp4",
+      "sha256": "19864a810380f35ae354ac580b77aca7909508a1dae5fd31a02fa89b6b57328f",
+      "source_sha256": "943ee49557d1427bed6f8aae2d9f08be3290a8a34ea33fbf4ff6bc7d7d40d77f"
     },
     "w01-vid-01": {
       "path": "2027-01/w01-vid-01.mp4",
@@ -41,6 +113,30 @@
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-vid-01-tt.mp4",
       "sha256": "e449e8f9f889d004084e673ac63a9ce5e6604a0bb9a11ba680caf457ba34ff86",
       "source_sha256": "a0bcede96411d5b79bd6e9bd73edbff50bd2258ef076144bb976f42b1b661c55"
+    },
+    "w01-yt-01": {
+      "path": "2027-02/w01-yt-01.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-02/w01-yt-01.mp4",
+      "sha256": "1565137185dbf2173b00e2fd1d5912f588eaefea49123d85127a678f13302899",
+      "source_sha256": "7cb99e9175ee7c771a0a019fa30a9536c9d7a11d9365c9dbfbe1f3952780a4d9"
+    },
+    "w01-yt-02": {
+      "path": "2027-02/w01-yt-02.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-02/w01-yt-02.mp4",
+      "sha256": "d83e24729be53bf7ec0a27c59d5d5286d75e5dc76a7c2f47a03c5c337e81f35d",
+      "source_sha256": "5997c4ee88b26a60b3d5457833d116bb62cc0e6f9e370a448a9d2a58deba7c0f"
+    },
+    "w01-yt-03": {
+      "path": "2027-01/w01-yt-03.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w01-yt-03.mp4",
+      "sha256": "b4249fcd4d87eb9e7ff8a700b8ad91d779a4ddb570f18f6baf2978040d56a451",
+      "source_sha256": "a58d2bffd483194f13db1807130009311dfdc47ec39508ce1782d61dc1a42ebf"
+    },
+    "w01-yt-07": {
+      "path": "2027-02/w01-yt-07.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-02/w01-yt-07.mp4",
+      "sha256": "4910b1b46de0787206cce879390448d5871e87c0944886b9119700d64a3ebdb1",
+      "source_sha256": "a3e71cbc7b15b6a00e103e4d843706dd9ba04010eb07891d8fe551597a610677"
     },
     "w52-pin-p1b": {
       "path": "2027-01/w52-pin-p1b.png",
@@ -192,6 +288,18 @@
       "sha256": "f0f42f4478e78a2d8ad3c2e95cc686f173ebc0fcf0f1b3dcd2d6f18ff98cc76e",
       "source_sha256": "b6f94c481edef00861766c5da72d00a51a926c30f16de8548299b05f71c1b922"
     },
+    "w53-pin-15": {
+      "path": "2027-02/w53-pin-15.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-02/w53-pin-15.png",
+      "sha256": "bdd27f997e67aed39ef8f488686410a89fe355ed3fe29620bec4f835d1b7f6c3",
+      "source_sha256": "13bf320ecb601d4b17a7e6180dd566103453ee767c731a8f7739bf50f79febb2"
+    },
+    "w53-pin-16": {
+      "path": "2027-02/w53-pin-16.png",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-02/w53-pin-16.png",
+      "sha256": "46e20cb4de3e629e606a16ef4db0290083afeb32871634f23b338241cb390f58",
+      "source_sha256": "02af66074dc234aef68829deeaaa5301e8194bb15cc67c668530f7399f35d722"
+    },
     "w53-pin-cl-01c": {
       "path": "2027-01/w53-pin-cl-01c.png",
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-pin-cl-01c.png",
@@ -233,6 +341,12 @@
       "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-01/w53-vid-03.mp4",
       "sha256": "981617a36123334607b2e391ea0c377baba1c5e43b11c46128a320ac15717c9d",
       "source_sha256": "76847a3b19995b741037f958a83b6d09fc00df6dfc81308f277f14c912253110"
+    },
+    "w53-vid-04": {
+      "path": "2027-02/w53-vid-04.mp4",
+      "raw_url": "https://raw.githubusercontent.com/merrypivot/assets/main/2027-02/w53-vid-04.mp4",
+      "sha256": "47dbc4eca44d40a6053cc38c38ff2ab5e19eab011e38235dc6c502cf6d14c8f8",
+      "source_sha256": "2c9bdad8b4aea57d5942f28d8c03779e7ef965317d0c1c80cdb93bf45c7b09e5"
     }
   },
   "schema": "mp.assets_manifest.v1"
